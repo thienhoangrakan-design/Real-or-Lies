@@ -1,0 +1,42 @@
+====================================================================
+      REAL OR LIES — POKER & BLACKJACK 2D (OFFLINE & MULTIPLAYER)
+====================================================================
+
+1. CÁCH CHẠY BẢN PORTABLE (KHÔNG CẦN CÀI PYTHON)
+   - Giải nén toàn bộ file ZIP vào một thư mục bất kỳ.
+   - Bấm đúp vào file: RealOrLies.exe để chơi ngay!
+   - Nếu Windows Defender hiện cảnh báo SmartScreen lần đầu, chọn
+     "More info" (Thông tin thêm) -> "Run anyway" (Vẫn chạy).
+
+2. CHƠI OFFLINE (1 NGƯỜI VS 1–4 AI ĐỌC VỊ TÂM LÝ)
+   - Chọn chế độ: Texas Hold'em Poker hoặc Blackjack (21).
+   - Chọn số lượng AI Bot (1 đến 4 Bot) -> bấm "Chơi Offline (Với AI)".
+   - Nhấn phím [Tab] trong ván để bật/tắt khung Debug "Real or Lies".
+
+3. CHƠI MULTIPLAYER CÙNG BẠN BÈ (TỐI ĐA 5 GHẾ, CÓ THỂ GHÉP THÊM AI)
+   * Người tạo phòng (Host):
+     1. Bấm "Chơi Multiplayer (LAN / IP)" -> chọn tab "Tạo phòng (Host)".
+     2. Nhập tên của bạn, chọn Poker hoặc Blackjack, chọn số AI bổ sung (0-4).
+     3. Bấm "Mở phòng ngay (Host)".
+     4. Màn hình sảnh sẽ hiện ĐỊA CHỈ PHÒNG (ví dụ: 192.168.1.10 : 5555).
+     5. Nếu Windows Firewall hỏi quyền truy cập mạng, bấm "Allow access".
+     6. Gửi địa chỉ IP & Port đó cho bạn bè. Khi đủ người, bấm "Bắt đầu ván chơi".
+
+   * Người vào phòng (Join):
+     1. Bấm "Chơi Multiplayer (LAN / IP)" -> chọn tab "Vào phòng (Join)".
+     2. Nhập tên của bạn, nhập Địa chỉ IP và Cổng (Port) mà Chủ phòng gửi.
+     3. Bấm "Kết nối vào phòng (Join)".
+
+   * Chơi cùng Wi-Fi / Mạng LAN:
+     Dùng trực tiếp IP LAN hiển thị trong sảnh (192.168.x.x).
+
+   * Chơi xa qua Internet (khác nhà / khác mạng):
+     Cài phần mềm tạo mạng LAN ảo miễn phí như Radmin VPN, ZeroTier hoặc
+     Tailscale, cùng vào 1 nhóm mạng rồi nhập IP ảo của Chủ phòng để kết nối!
+
+4. Ý NGHĨA MÀU VIỀN AVATAR TRÒN (HỆ THỐNG REAL OR LIES)
+   - Xám:        Bình thường / đang quan sát
+   - Vàng:       Đang nghi ngờ (đổi nhịp cược hoặc suy nghĩ chậm)
+   - Đỏ:         Nghi bạn đang Bluff / nói dối (Lies)
+   - Xanh dương: Tin bạn đang cầm bài mạnh thật (Real)
+====================================================================
